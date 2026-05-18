@@ -1,0 +1,81 @@
+
+body {
+    background-color: #92c7db;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-custom {
+    background-color: #180e7d; 
+    padding: 15px 0;
+}
+
+.navbar-custom .nav-link, .navbar-custom .navbar-brand {
+    color: rgb(218, 215, 237) !important;
+}
+
+h2 {
+    color: #060a73;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.card-form {
+    background-color: #e3f2fd; 
+    border: 1px solid #007bff;  
+    border-radius: 12px;       
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+}
+
+.btn-edit {
+    background-color: #0dcaf0; 
+    color: white !important;
+    border: none;
+}
+
+.btn-delete {
+    background-color: #f87171; 
+    color: white !important;
+    border: none;
+}
+
+.table thead {
+    background-color: #2d6cab; 
+    color: rgb(55, 167, 135);
+}
+
+.navbar-custom .btn-outline-light {
+    border-radius: 20px; 
+    border-width: 1.5px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar-custom .btn-outline-light:hover {
+    background-color: rgb(36, 99, 234);
+    color: #1b0661 !important; 
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo-clinica {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.texto-grande {
+    font-size: 2.2rem;
+    font-weight: 800;  
+    color: rgb(61, 53, 220);    
+    letter-spacing: -1px;
+    margin-left: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2); 
+}
+
+.logo-clinica {
+    font-size: 2.5rem;
+}
+

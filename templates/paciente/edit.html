@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-primary mb-4"><i class="fas fa-user-injured me-2"></i>Actualizar Datos del Paciente</h2>
+
+        <div class="card p-4 shadow-sm border-primary-subtle bg-primary-subtle mb-4">
+            <form method="POST" action="{{ url_for('paciente.edit', id=paciente.id_paciente) }}" class="row g-4">
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Nombre Completo</label>
+                    <input type="text" name="nombre" class="form-control form-control-lg" value="{{ paciente.nombre }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Edad</label>
+                    <input type="number" name="edad" class="form-control form-control-lg" value="{{ paciente.edad }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Dirección de Domicilio</label>
+                    <input type="text" name="direccion" class="form-control form-control-lg" value="{{ paciente.direccion }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Teléfono / Celular</label>
+                    <input type="text" name="telefono" class="form-control form-control-lg" value="{{ paciente.telefono }}" required>
+                </div>
+    
+                <div class="col-12 d-grid gap-2 d-md-flex mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold shadow-sm">Actualizar Paciente</button>
+                    <a href="/pacientes" class="btn btn-secondary btn-lg px-5 fw-bold shadow-sm">Cancelar</a>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

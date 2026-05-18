@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-primary mb-4"><i class="fas fa-edit me-2"></i>Actualizar Datos del Médico</h2>
+
+        <div class="card p-4 shadow-sm border-primary-subtle bg-primary-subtle mb-4">
+            <form method="POST" action="{{ url_for('medico.edit', id=medico.id_medico) }}" class="row g-4">
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Nombre del Médico</label>
+                    <input type="text" name="nombre" class="form-control form-control-lg" value="{{ medico.nombre }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Especialidad</label>
+                    <input type="text" name="especialidad" class="form-control form-control-lg" value="{{ medico.especialidad }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Teléfono</label>
+                    <input type="text" name="telefono" class="form-control form-control-lg" value="{{ medico.telefono }}" required>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label fw-bold">Correo Electrónico</label>
+                    <input type="email" name="correo" class="form-control form-control-lg" value="{{ medico.correo }}" required>
+                </div>
+
+                <div class="col-12 d-grid gap-2 d-md-flex mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold shadow-sm">Guardar Cambios</button>
+                    <a href="/medicos" class="btn btn-secondary btn-lg px-5 fw-bold shadow-sm">Cancelar</a>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
